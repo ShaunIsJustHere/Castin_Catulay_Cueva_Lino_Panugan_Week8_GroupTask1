@@ -1,4 +1,4 @@
-import {View, Text, FlatList, StyleSheet, Button, TouchableOpacity} from 'react-native';
+import {View, Text, FlatList, StyleSheet, TouchableOpacity} from 'react-native';
 
 const menuItems = [
   {id: '1', category: 'Waffles', name: 'Chocolate'},
