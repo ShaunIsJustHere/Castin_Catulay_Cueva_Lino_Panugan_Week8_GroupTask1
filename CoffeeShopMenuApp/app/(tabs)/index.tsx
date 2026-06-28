@@ -23,7 +23,7 @@ export default function HomeScreen() {
             <Text style={styles.category}>{item.category}</Text>
             <Text style={styles.name}>{item.name}</Text>
             <TouchableOpacity style={styles.buttonContainer}>
-              <Text style={styles.borderText}>View Item</Text>
+              <Text style={styles.buttonText}>View Item</Text>
             </TouchableOpacity>
           </View>
         )}
@@ -39,5 +39,5 @@ const styles = StyleSheet.create({
   category: {fontSize: 12, color: '#888', fontWeight: 'bold'},
   name: {fontSize: 18, color: '#FAF9F5', fontWeight: 'bold'},
   buttonContainer: {width: 100, borderColor: '#FAF9F5', borderWidth: 2, backgroundColor: '#30302E', borderRadius: 10, margin: 10},
-  borderText: {color: '#FAF9F5', fontWeight: 'bold', textAlign: 'center', padding: 10}
+  buttonText: {color: '#FAF9F5', fontWeight: 'bold', textAlign: 'center', padding: 10}
 });
